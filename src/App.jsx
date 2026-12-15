@@ -2,8 +2,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_URL = import.meta.env.VITE_API_BASE_URL || 'http://172.170.77.75'
-
+const API_URL = 'https://matia-taskhub.duckdns.org'
 function App() {
   const [tasks, setTasks] = useState([])
   const [title, setTitle] = useState('')
